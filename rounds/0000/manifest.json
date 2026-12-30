@@ -1,0 +1,11 @@
+{
+  "round": "0000",
+  "zkeys": {
+    "claim-owner": "f639d1a886360a69948628316fa72d1b422f26c445419e4e00ba2602fa491a12",
+    "transfer2x2-referral": "24a2f5bbc54e5d05d53129c681fd4a4d94eaf722f8eaa213b12ce29052adaa04"
+  },
+  "contributions": {
+    "claim-owner": [],
+    "transfer2x2-referral": []
+  }
+}

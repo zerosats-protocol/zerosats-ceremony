@@ -1,0 +1,21 @@
+{
+  "compiler": {
+    "circom2": "0.2.23",
+    "circomlib": "2.0.5",
+    "flags": "--O2"
+  },
+  "circuits": [
+    {
+      "id": "claim-owner",
+      "source": "circuits/claim_owner.circom",
+      "sourceSha256": "559cf41692a99963871ab03e01a29cf5e4229c22098d364bc159fb12abfbd476",
+      "r1csSha256": "e59975dfc448ba0d66fe8e021213a20dd5d3866eb868473abc0ff4a0698e9995"
+    },
+    {
+      "id": "transfer2x2-referral",
+      "source": "circuits/transfer2x2-referral.circom",
+      "sourceSha256": "cc35d344dc52afd3d97138137ebcdd766fa27d13661861748d724aadc5e89159",
+      "r1csSha256": "90988f78c85a1231fb2fd2a9634ddd77a9a3325002a2d6ba1ff3b8c6f4f53d80"
+    }
+  ]
+}
