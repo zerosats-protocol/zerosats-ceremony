@@ -58,6 +58,22 @@
         "transfer2x2-referral": "24a2f5bbc54e5d05d53129c681fd4a4d94eaf722f8eaa213b12ce29052adaa04"
       },
       "hash": "9d44d7231d9da2a95cfd20293647ce903290629392d651bb9d7748bde21419b0"
+    },
+    {
+      "type": "round",
+      "previous": "9d44d7231d9da2a95cfd20293647ce903290629392d651bb9d7748bde21419b0",
+      "round": "0001",
+      "participant": "project",
+      "external": false,
+      "contributionHashes": {
+        "claim-owner": "c3ae97ae8cbec6f4deced7d0cdf360a0459edd291eeebeda076c329756a761c3a29b4fc213df76e1a76984e6408173e3814982d7ed6ec5f31d19348096a88917",
+        "transfer2x2-referral": "2c580e70a322db9de9b3f203051538363bfdcd7546dd1c5a3d1f7556143532cfe849fbac534de1208e077831156c161ee0de60ec352281cad9009b473bf9059c"
+      },
+      "zkeys": {
+        "claim-owner": "ccd3dec01886c081a93be3082d671a6beddbcfe5b63c90aa45a8caf64e8dcfb9",
+        "transfer2x2-referral": "f035fb280f927e8a3990fd083961f142e960e5dabb15167a64a547b7f480147c"
+      },
+      "hash": "edadc09a372423e61b2c9cbb1f3b87d7e47c849c373e2eb6b993706d0614bad4"
     }
   ]
 }

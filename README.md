@@ -6,7 +6,7 @@ mainnet: the rules, every round's files, the record (`transcript.json`) and the 
 - [Rules](RULES.md)
 - [Participant guide](PARTICIPANT-GUIDE.md)
 
-**Status:** round 0000 (the starting keys, no contribution yet) is published in `rounds/0000/`, with `transcript.json` and `build-manifest.json`. Round 0001 has not been published yet.
+**Status:** round 0000 (the starting keys, no contribution yet) is published in `rounds/0000/`, with `transcript.json` and `build-manifest.json`. Round 0001 (the project's own contribution) is accepted and published in `rounds/0001/`. Round 0002 is next; its input is `rounds/0001/`.
 
 ## Source code
 
@@ -22,7 +22,7 @@ The same commit is named in the post on the project's X account that announces t
 
 | Round | Public nickname | Relationship to the project | Deadline (UTC) | Result | Computer used | Statement |
 |---|---|---|---|---|---|---|
-| 0001 | project | project | 2026-12-31 18:00 | | | |
+| 0001 | project | project | 2026-12-31 18:00 | accepted 2026-12-30 | everyday computer, online | this repository: `rounds/0001/attestation.txt` |
 | 0002 | tide | none | 2027-01-01 12:00 | | | |
 | 0003 | ember | none | 2027-01-02 00:00 | | | |
 | 0004 | quartz | none | 2027-01-02 12:00 | | | |
@@ -44,6 +44,7 @@ Each hash covers everything before it.
 |---|---|---|
 | Start (entry 0) | `3a15905926ad413be02f0c22621189eebc55dc2bebebd4568600c642920ef2cb` | 2026-12-30 |
 | Round 0000 verified (entry 1) | `9d44d7231d9da2a95cfd20293647ce903290629392d651bb9d7748bde21419b0` | 2026-12-30 |
+| Round 0001 accepted (entry 2) | `edadc09a372423e61b2c9cbb1f3b87d7e47c849c373e2eb6b993706d0614bad4` | 2026-12-30 |
 
 ---
 
@@ -54,7 +55,7 @@ Each hash covers everything before it.
 - [规则](RULES.md#规则中文)
 - [参与者指南](PARTICIPANT-GUIDE.md#参与者指南中文)
 
-**状态：** 第 0000 轮（起始密钥，还没有任何贡献）已公布在 `rounds/0000/`，同时公布了 `transcript.json` 和 `build-manifest.json`。第 0001 轮还没有公布。
+**状态：** 第 0000 轮（起始密钥，还没有任何贡献）已公布在 `rounds/0000/`，同时公布了 `transcript.json` 和 `build-manifest.json`。第 0001 轮（项目方自己的贡献）已接受，公布在 `rounds/0001/`。下一轮是第 0002 轮，输入是 `rounds/0001/`。
 
 第 0002–0005 轮的四位由项目创始人邀请，是创始人认识的人；四位彼此不认识，没有从项目得到报酬，也没有参与项目的工作。以上是项目方的说法，读者无法独立核实。上一轮被接受后，下一轮就可以开始，不必等到截止时间。
 
