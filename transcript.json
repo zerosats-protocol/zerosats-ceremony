@@ -116,6 +116,16 @@
         "transfer2x2-referral": "7d4f2bb5385ca965b829a88e86accdb6458d0902117b58ec23c7fb16d0940fbb"
       },
       "hash": "868bdeb53f71b24992a495cdc09b0a4583e0b9a8fcd53031df64a8d2523a3b74"
+    },
+    {
+      "type": "statement",
+      "previous": "868bdeb53f71b24992a495cdc09b0a4583e0b9a8fcd53031df64a8d2523a3b74",
+      "round": "0003",
+      "statement": {
+        "kind": "public-post",
+        "url": "https://github.com/kingkaid/zerosats-0003-ember/commit/a1f7533206299f610f2d878922ce0df3b7ad5886"
+      },
+      "hash": "9ae128c285b5c4223fe19751673c8dd3f3e0617ff0fd1bbca28249e07bdf8ad6"
     }
   ]
 }
