@@ -100,6 +100,22 @@
         "url": "https://gist.github.com/a07464218477-bit/d5f43e8f3a6c9cf153facefbd7971e7e"
       },
       "hash": "15264ad17348df6330cd9b66a90c20d2b52a1e99a5c9b2bb95d1f664a8634de9"
+    },
+    {
+      "type": "round",
+      "previous": "15264ad17348df6330cd9b66a90c20d2b52a1e99a5c9b2bb95d1f664a8634de9",
+      "round": "0003",
+      "participant": "ember",
+      "external": true,
+      "contributionHashes": {
+        "claim-owner": "e286cfa0b9efef1cb4024232cf8c69cfe6e3c671545cfae887851d55ad2319ac28ac234f78c055277fa7181e5020ff40794e51ac583b26200afd0eb45fc7b6f2",
+        "transfer2x2-referral": "235acae05cdc1bf233b2e03f7ed63d04f187a3d4431989f3ecacf1a45b3d1075a85cc59dfc82a32702fba559d5eefadb8b2d5358539ffdcbf57d1933183d73b0"
+      },
+      "zkeys": {
+        "claim-owner": "80181e711984cfb998d5a4df7309ace7c72f3f7564341590906b5ba304df1fed",
+        "transfer2x2-referral": "7d4f2bb5385ca965b829a88e86accdb6458d0902117b58ec23c7fb16d0940fbb"
+      },
+      "hash": "868bdeb53f71b24992a495cdc09b0a4583e0b9a8fcd53031df64a8d2523a3b74"
     }
   ]
 }
