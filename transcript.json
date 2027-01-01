@@ -74,6 +74,32 @@
         "transfer2x2-referral": "f035fb280f927e8a3990fd083961f142e960e5dabb15167a64a547b7f480147c"
       },
       "hash": "edadc09a372423e61b2c9cbb1f3b87d7e47c849c373e2eb6b993706d0614bad4"
+    },
+    {
+      "type": "round",
+      "previous": "edadc09a372423e61b2c9cbb1f3b87d7e47c849c373e2eb6b993706d0614bad4",
+      "round": "0002",
+      "participant": "tide",
+      "external": true,
+      "contributionHashes": {
+        "claim-owner": "2dfd84202f1cbb3dbab725ea01f03b6d7614f751acf87b80b5edd63c097209cc3fd31a204d26944cd827fc3db544b14ec0fbeb1ce6c993ff143d6d1e936006b9",
+        "transfer2x2-referral": "43503d9862554857b44ab028c424aa083da21c260c3ea3ccaa314df3a1783f3ed690673626def600dd3cace2ef10d633671246c36170130867ab73c8a12402c0"
+      },
+      "zkeys": {
+        "claim-owner": "a90ad0d1da89357e37285a02fc70dd3f0a54b69891d0df4028b1f1d6f5888384",
+        "transfer2x2-referral": "6f22933400432b62344203d7523e9254ba5bfd4874c2203fdfe59c82f1f49e4d"
+      },
+      "hash": "fcac068356617b7fe954c67b8de8e2f8f752219f43c399ff8821b8545d9b9343"
+    },
+    {
+      "type": "statement",
+      "previous": "fcac068356617b7fe954c67b8de8e2f8f752219f43c399ff8821b8545d9b9343",
+      "round": "0002",
+      "statement": {
+        "kind": "public-post",
+        "url": "https://gist.github.com/a07464218477-bit/d5f43e8f3a6c9cf153facefbd7971e7e"
+      },
+      "hash": "15264ad17348df6330cd9b66a90c20d2b52a1e99a5c9b2bb95d1f664a8634de9"
     }
   ]
 }
