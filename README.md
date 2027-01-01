@@ -23,7 +23,7 @@ The same commit is named in the post on the project's X account that announces t
 | Round | Public nickname | Relationship to the project | Deadline (UTC) | Result | Computer used | Statement |
 |---|---|---|---|---|---|---|
 | 0001 | project | project | 2026-12-31 18:00 | accepted 2026-12-30 | everyday computer, online | this repository: `rounds/0001/attestation.txt` |
-| 0002 | tide | none | 2027-01-01 12:00 | accepted 2027-01-01 | Mac mini, Apple M4 (which of the guide's three kinds: not stated yet) | https://gist.github.com/a07464218477-bit/d5f43e8f3a6c9cf153facefbd7971e7e |
+| 0002 | tide | none | 2027-01-01 12:00 | accepted 2027-01-01 | everyday computer (Mac mini, Apple M4), shut down and restarted afterwards | https://gist.github.com/a07464218477-bit/d5f43e8f3a6c9cf153facefbd7971e7e |
 | 0003 | ember | none | 2027-01-02 00:00 | | | |
 | 0004 | quartz | none | 2027-01-02 12:00 | | | |
 | 0005 | north | none | 2027-01-03 00:00 | | | |
