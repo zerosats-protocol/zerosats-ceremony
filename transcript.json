@@ -142,6 +142,16 @@
         "transfer2x2-referral": "ad8f67d4af216ccfd0da12d1479e85f4f6173f6ca36b3f7f29ad0702b0ac033c"
       },
       "hash": "faa9a558d7f3aa3c7164b663bfa4e4f542f50170164182505c42a38b99d9c76c"
+    },
+    {
+      "type": "statement",
+      "previous": "faa9a558d7f3aa3c7164b663bfa4e4f542f50170164182505c42a38b99d9c76c",
+      "round": "0004",
+      "statement": {
+        "kind": "public-post",
+        "url": "https://x.com/Mandy03777/status/2139208910997512426"
+      },
+      "hash": "7a8643518510b2d07a9539ac6746a7a537e28e838e57f11f03438eed53012891"
     }
   ]
 }
