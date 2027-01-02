@@ -126,6 +126,22 @@
         "url": "https://github.com/kingkaid/zerosats-0003-ember/commit/a1f7533206299f610f2d878922ce0df3b7ad5886"
       },
       "hash": "9ae128c285b5c4223fe19751673c8dd3f3e0617ff0fd1bbca28249e07bdf8ad6"
+    },
+    {
+      "type": "round",
+      "previous": "9ae128c285b5c4223fe19751673c8dd3f3e0617ff0fd1bbca28249e07bdf8ad6",
+      "round": "0004",
+      "participant": "quartz",
+      "external": true,
+      "contributionHashes": {
+        "claim-owner": "834a1b5ca221bf1cc76c639596881bff488b62c8defbb1d01423f0a5ac5c91ce27149d58e8a1c65b65e1edf5be3e207a02569b97445c25498c326b585ed4f103",
+        "transfer2x2-referral": "10c7b29ac3efb8379f955a4728d699aa3bdcd3584f4fa8907abe0cdbd92e87d1c937ef9b1b6e41e15ce79f40c5b187e836b165616e3a56f2a3786d2743b6354e"
+      },
+      "zkeys": {
+        "claim-owner": "9492dcdc2f3cd821b92871a5862b6b46bd5ca74015131467d44db5260824ce29",
+        "transfer2x2-referral": "ad8f67d4af216ccfd0da12d1479e85f4f6173f6ca36b3f7f29ad0702b0ac033c"
+      },
+      "hash": "faa9a558d7f3aa3c7164b663bfa4e4f542f50170164182505c42a38b99d9c76c"
     }
   ]
 }

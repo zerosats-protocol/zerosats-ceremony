@@ -6,7 +6,7 @@ mainnet: the rules, every round's files, the record (`transcript.json`) and the 
 - [Rules](RULES.md)
 - [Participant guide](PARTICIPANT-GUIDE.md)
 
-**Status:** round 0000 (the starting keys, no contribution yet) is published in `rounds/0000/`, with `transcript.json` and `build-manifest.json`. Round 0001 (the project's own contribution) is accepted and published in `rounds/0001/`. Round 0002 (tide) is accepted and published in `rounds/0002/`, with the participant's public statement recorded. Round 0003 (ember) is accepted and published in `rounds/0003/`, with the participant's public statement recorded. Round 0004 is next; its input is `rounds/0003/`.
+**Status:** round 0000 (the starting keys, no contribution yet) is published in `rounds/0000/`, with `transcript.json` and `build-manifest.json`. Round 0001 (the project's own contribution) is accepted and published in `rounds/0001/`. Round 0002 (tide) is accepted and published in `rounds/0002/`, with the participant's public statement recorded. Round 0003 (ember) is accepted and published in `rounds/0003/`, with the participant's public statement recorded. Round 0004 (quartz) is verified and published in `rounds/0004/`; the participant's public statement is not recorded yet. Round 0005 is next; its input is `rounds/0004/`.
 
 ## Source code
 
@@ -25,7 +25,7 @@ The same commit is named in the post on the project's X account that announces t
 | 0001 | project | project | 2026-12-31 18:00 | accepted 2026-12-30 | everyday computer, online | this repository: `rounds/0001/attestation.txt` |
 | 0002 | tide | none | 2027-01-01 12:00 | accepted 2027-01-01 | everyday computer (Mac mini, Apple M4), shut down and restarted afterwards | https://gist.github.com/a07464218477-bit/d5f43e8f3a6c9cf153facefbd7971e7e |
 | 0003 | ember | none | 2027-01-02 00:00 | accepted 2027-01-01 | everyday computer (Mac Pro), shut down and restarted afterwards | https://github.com/kingkaid/zerosats-0003-ember/commit/a1f7533206299f610f2d878922ce0df3b7ad5886 |
-| 0004 | quartz | none | 2027-01-02 12:00 | | | |
+| 0004 | quartz | none | 2027-01-02 12:00 | accepted 2027-01-02 | not stated yet | not recorded yet |
 | 0005 | north | none | 2027-01-03 00:00 | | | |
 
 The four participants of rounds 0002–0005 were invited by the project's founder and are people the founder knows. They
@@ -49,6 +49,7 @@ Each hash covers everything before it.
 | Round 0002 statement recorded (entry 4) | `15264ad17348df6330cd9b66a90c20d2b52a1e99a5c9b2bb95d1f664a8634de9` | 2027-01-01 |
 | Round 0003 accepted (entry 5) | `868bdeb53f71b24992a495cdc09b0a4583e0b9a8fcd53031df64a8d2523a3b74` | 2027-01-01 |
 | Round 0003 statement recorded (entry 6) | `9ae128c285b5c4223fe19751673c8dd3f3e0617ff0fd1bbca28249e07bdf8ad6` | 2027-01-01 |
+| Round 0004 accepted (entry 7) | `faa9a558d7f3aa3c7164b663bfa4e4f542f50170164182505c42a38b99d9c76c` | 2027-01-02 |
 
 ---
 
@@ -59,7 +60,7 @@ Each hash covers everything before it.
 - [规则](RULES.md#规则中文)
 - [参与者指南](PARTICIPANT-GUIDE.md#参与者指南中文)
 
-**状态：** 第 0000 轮（起始密钥，还没有任何贡献）已公布在 `rounds/0000/`，同时公布了 `transcript.json` 和 `build-manifest.json`。第 0001 轮（项目方自己的贡献）已接受，公布在 `rounds/0001/`。第 0002 轮（tide）已接受，公布在 `rounds/0002/`，参与者的公开声明已记录。第 0003 轮（ember）已接受，公布在 `rounds/0003/`，参与者的公开声明已记录。下一轮是第 0004 轮，输入是 `rounds/0003/`。
+**状态：** 第 0000 轮（起始密钥，还没有任何贡献）已公布在 `rounds/0000/`，同时公布了 `transcript.json` 和 `build-manifest.json`。第 0001 轮（项目方自己的贡献）已接受，公布在 `rounds/0001/`。第 0002 轮（tide）已接受，公布在 `rounds/0002/`，参与者的公开声明已记录。第 0003 轮（ember）已接受，公布在 `rounds/0003/`，参与者的公开声明已记录。第 0004 轮（quartz）已验证，公布在 `rounds/0004/`，参与者的公开声明还没有记录。下一轮是第 0005 轮，输入是 `rounds/0004/`。
 
 第 0002–0005 轮的四位由项目创始人邀请，是创始人认识的人；四位彼此不认识，没有从项目得到报酬，也没有参与项目的工作。以上是项目方的说法，读者无法独立核实。上一轮被接受后，下一轮就可以开始，不必等到截止时间。
 
