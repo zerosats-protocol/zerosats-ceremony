@@ -25,7 +25,7 @@ The same commit is named in the post on the project's X account that announces t
 | 0001 | project | project | 2026-12-31 18:00 | accepted 2026-12-30 | everyday computer, online | this repository: `rounds/0001/attestation.txt` |
 | 0002 | tide | none | 2027-01-01 12:00 | accepted 2027-01-01 | everyday computer (Mac mini, Apple M4), shut down and restarted afterwards | https://gist.github.com/a07464218477-bit/d5f43e8f3a6c9cf153facefbd7971e7e |
 | 0003 | ember | none | 2027-01-02 00:00 | accepted 2027-01-01 | everyday computer (Mac Pro), shut down and restarted afterwards | https://github.com/kingkaid/zerosats-0003-ember/commit/a1f7533206299f610f2d878922ce0df3b7ad5886 |
-| 0004 | quartz | none | 2027-01-02 12:00 | accepted 2027-01-02 | not stated yet | not recorded yet |
+| 0004 | quartz | none | 2027-01-02 12:00 | accepted 2027-01-02 | everyday computer (MacBook Air, Apple M1), shut down and restarted afterwards | not recorded yet |
 | 0005 | north | none | 2027-01-03 00:00 | | | |
 
 The four participants of rounds 0002–0005 were invited by the project's founder and are people the founder knows. They
